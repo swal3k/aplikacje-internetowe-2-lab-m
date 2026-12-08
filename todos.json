@@ -4,8 +4,29 @@
       "id": 2,
       "title": "Hello Again World",
       "deadline": "2000-01-01",
+      "completed": true,
+      "archived": true
+    },
+    {
+      "title": "Zrobić lab m ",
+      "deadline": "2026-12-08",
       "completed": false,
-      "archived": false
+      "archived": false,
+      "id": 3
+    },
+    {
+      "title": "Pojechac na zajęcia",
+      "deadline": "2026-12-09",
+      "completed": false,
+      "archived": false,
+      "id": 4
+    },
+    {
+      "title": "Napisac inzynierke",
+      "deadline": "2026-12-24",
+      "completed": false,
+      "archived": false,
+      "id": 5
     }
   ]
 }
