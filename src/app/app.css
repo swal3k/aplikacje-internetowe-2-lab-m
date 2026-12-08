@@ -1,21 +1,10 @@
-header {
-  background: #323c85;
-  color: #e8e7fa;
-  padding: 0 20px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+mat-toolbar h1 {
+  margin: 0;
+  font-size: 1.5rem;
 }
 
-nav a {
-  color: #e8e7fa;
-  text-decoration: none;
-  margin-left: 20px;
-  font-size: 1.1rem;
-}
-
-nav a.active {
-  text-decoration: underline;
+.spacer {
+  flex: 1 1 auto;
 }
 
 .router-outlet {

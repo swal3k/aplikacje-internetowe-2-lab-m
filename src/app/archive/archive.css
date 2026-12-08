@@ -3,31 +3,6 @@
   margin: 0 auto;
 }
 
-.task {
-  display: flex;
-  align-items: center;
-  background: white;
-  border: 1px solid black;
-  padding: 12px;
+mat-card {
   margin-bottom: 12px;
-}
-
-.title {
-  flex: 1;
-  font-size: 1.1rem;
-}
-
-.deadline {
-  width: 140px;
-}
-
-.deadline span {
-  background: orange;
-  padding: 4px 8px;
-  border-radius: 8px;
-}
-
-.actions {
-  width: 80px;
-  text-align: right;
 }

@@ -10,7 +10,7 @@
     {
       "title": "Zrobić lab m ",
       "deadline": "2026-12-08",
-      "completed": false,
+      "completed": true,
       "archived": false,
       "id": 3
     },
@@ -24,7 +24,7 @@
     {
       "title": "Napisac inzynierke",
       "deadline": "2026-12-24",
-      "completed": false,
+      "completed": true,
       "archived": false,
       "id": 5
     }
